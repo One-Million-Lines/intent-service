@@ -1,0 +1,14 @@
+intent_text,group_intent,action_name,status,language,priority
+"remind me tomorrow to call John",reminders,create_reminder,active,en,high
+"set a reminder for the dentist next week",reminders,create_reminder,active,en,normal
+"schedule a meeting with Alex on Friday",calendar,create_event,active,en,normal
+"create a calendar event for the team sync",calendar,create_event,active,en,normal
+"show me my unread emails",email,list_unread_emails,active,en,normal
+"do I have any new messages in my inbox",email,list_unread_emails,active,en,normal
+"draft a reply to this message",email,draft_reply,active,en,normal
+"help me write an answer to this email",email,draft_reply,active,en,normal
+"what's the weather like today",weather,get_weather,active,en,low
+"play some relaxing music",music,play_music,active,en,low
+"rappelle-moi d'appeler Jean demain",reminders,create_reminder,active,fr,normal
+"erinnere mich morgen den Zahnarzt anzurufen",reminders,create_reminder,active,de,normal
+"this old intent is no longer used",legacy,old_action,inactive,en,low
